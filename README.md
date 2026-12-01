@@ -42,6 +42,8 @@ to integrating them with hardware and robotic platforms.
 | Project | Description |
 |---|---|
 | [QArm Robotic Writing System](https://github.com/adenikeadewumi/Qarm_writing_system) | Camera-based handwritten digit recognition and robotic writing using OpenCV, ONNX and the Quanser QArm. |
+| [Aether Beacon](https://github.com/adenikeadewumi/Aether_beacon) |A GPS-enabled emergency alert system using ESP8266 and LoRa communication to transmit SOS messages, verify delivery through acknowledgements, and monitor emergency alerts through a Python dashboard. |
+| [Waste Management System](https://github.com/adenikeadewumi/Aether_beacon) |An automated waste classification and sorting system using MobileNetV3Small and TensorFlow Lite for efficient, real-time waste recognition on a Raspberry Pi 3 Model B. |
 | [Fruit Sorting Robotic Arm](https://github.com/adenikeadewumi/fruit-sorting-robotic-arm) | Robotic fruit-sorting project exploring the integration of perception and robotic systems. |
 | [DSN Bootcamp 2026](https://github.com/adenikeadewumi/DSN-bootcamp-2026) | Machine learning pipeline for sales prediction, featuring feature engineering, leakage-safe target encoding and CatBoost. |
 | [Quantum Machine Learning](https://github.com/adenikeadewumi/Quantum-Machine-Learning-QML-) | Explorations in quantum computing and quantum machine learning, including model robustness. |
